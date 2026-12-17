@@ -1,0 +1,10 @@
+# зависимости ДЗ 5 (окружение ml: python 3.11, torch 2.6.0+cpu)
+# neuralforecast строго 2.0.1: в 3.x другой API (NBEATS/decompose) и требования к torch
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.0
+neuralforecast==2.0.1
+pytorch-lightning>=2.0
+ucimlrepo>=0.0.7
+pyarrow>=12.0
